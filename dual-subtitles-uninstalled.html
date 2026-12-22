@@ -72,12 +72,7 @@
         align-items: center;
         gap: .7rem;
         padding-block: 1.6rem;
-      }
-      .brand h1 {
-        margin: 0;
-        font-size: var(--text-md);
         font-weight: 750;
-        line-height: 1.75;
       }
       .subtitle-mark {
         display: grid;
@@ -126,17 +121,17 @@
         font-weight: 750;
         letter-spacing: .08em;
       }
-      h2 {
+      h1 {
         margin: 0 0 .65rem;
         font-size: clamp(1.65rem, 5vw, 2.4rem);
         line-height: 1.35;
         text-wrap: balance;
       }
       /* 2枚目のカードは同じ内容の別言語なので、見出しを一段小さくする */
-      .card + .card h2 { font-size: clamp(1.35rem, 4vw, 1.75rem); }
-      h3 {
-        margin: 0 0 .3rem;
-        font-size: var(--text-md);
+      .card + .card h1 { font-size: clamp(1.5rem, 4vw, 1.75rem); }
+      h2 {
+        margin: 0 0 .35rem;
+        font-size: 1.125rem;
         line-height: 1.5;
       }
       p {
@@ -232,13 +227,13 @@
     <a href="#main-content" class="skip-link">本文へ移動 / Skip to content</a>
     <header class="brand wrap">
       <span class="subtitle-mark" aria-hidden="true"></span>
-      <h1>Dual Subtitles</h1>
+      <span>Dual Subtitles</span>
     </header>
     <main id="main-content" class="wrap">
       <div id="cards" class="cards">
         <section id="card-ja" class="card" lang="ja" aria-labelledby="title-ja">
           <span class="card-lang" aria-hidden="true">日本語</span>
-          <h2 id="title-ja">ご利用ありがとうございました</h2>
+          <h1 id="title-ja">ご利用ありがとうございました</h1>
           <p>Dual Subtitles をお使いいただき、ありがとうございました。よろしければ、削除した理由を30秒ほどのアンケートで教えてください。今後の改善に役立てます。</p>
           <a
             class="action"
@@ -252,14 +247,14 @@
 
           <div class="more">
             <div>
-              <h3>うまく動かなかった場合</h3>
+              <h2>うまく動かなかった場合</h2>
               <p>字幕が出ない、ずれるなどでお困りだった場合は、サポートページから状況をお知らせください。</p>
               <div class="links">
                 <a class="link-button" href="dual-subtitles-support.html">サポートページを開く</a>
               </div>
             </div>
             <div>
-              <h3>もう一度使う</h3>
+              <h2>もう一度使う</h2>
               <p>間違えて削除した場合や、また使いたくなったときは、ストアから入れ直せます。</p>
               <div class="links">
                 <a
@@ -281,7 +276,7 @@
 
         <section id="card-en" class="card" lang="en" aria-labelledby="title-en">
           <span class="card-lang" aria-hidden="true">English</span>
-          <h2 id="title-en">Thanks for using Dual Subtitles</h2>
+          <h1 id="title-en">Thanks for using Dual Subtitles</h1>
           <p>Thank you for giving Dual Subtitles a try. If you have 30 seconds, please tell us why you removed it. Your answer helps us improve the extension.</p>
           <a
             class="action"
@@ -295,14 +290,14 @@
 
           <div class="more">
             <div>
-              <h3>Something wasn’t working?</h3>
+              <h2>Something wasn’t working?</h2>
               <p>If subtitles were missing or out of sync, tell us what happened on the support page.</p>
               <div class="links">
                 <a class="link-button" href="dual-subtitles-support.html">Open the support page</a>
               </div>
             </div>
             <div>
-              <h3>Want it back?</h3>
+              <h2>Want it back?</h2>
               <p>If you removed it by mistake or change your mind, you can reinstall it from the store.</p>
               <div class="links">
                 <a
