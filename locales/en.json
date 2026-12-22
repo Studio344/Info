@@ -168,6 +168,9 @@
       "report_context": "If you choose to check details for a subtitle issue report from a Prime Video or Netflix playback tab, you can include the service, available title, season and episode, current playback position, and the languages and types of both subtitle tracks. Where available, you can also include the extension version and the browser type and major version. A report started from Disney+ or from settings can prefill only extension and browser details. You can review or remove fields before opening the form, or open it without prefilled data.",
       "report_transfer": "Google receives the selected fields when you open the prefilled Google Form, including if you close the form without submitting it. Prefill excludes playback-page URLs, content IDs, subtitle text, account details and licence keys. The extension does not keep a permanent copy of the report details it gathered. Please do not enter personal or authentication information in the free-text field.",
       "report_handling": "Submitted answers are kept in a private Google Sheet. The developer reviews submitted answers to reproduce subtitle issues and improve the extension and uses OpenAI Codex to help check and categorise new reports. Reports are kept for as long as needed for this work.",
+      "uninstall_title": "Uninstall survey",
+      "uninstall_page": "In versions that support the uninstall survey, removing the extension makes the browser open a page on the Studio344 site. The URL of that page carries only the extension version number. It does not include subtitle text, playback-page URLs, viewing history, settings or licence keys. The page uses no cookies, analytics tags or external resources.",
+      "uninstall_survey": "Pressing the button on that page opens a Google Form survey in a new tab. Answering is optional and anonymous, and the survey does not collect email addresses. If the form is prefilled with the version number, Google receives that number when the form opens. The developer reviews submitted answers to improve the extension.",
       "limited_title": "4. Chrome Web Store limited use",
       "limited_desc": "The extension uses data to display, select, format or translate subtitles and to troubleshoot these features when you choose to report a problem. It does not sell data or use it for advertising, profiling or creditworthiness. Our use of user data follows the Chrome Web Store User Data Policy, including its Limited Use requirements.",
       "storage_title": "5. Local storage",
@@ -199,7 +202,7 @@
       "changes_desc": "Material changes to this policy will be published on this page with an updated date, and the extension's version will be raised in the same change.",
       "contact_title": "12. Contact",
       "contact_desc": "For questions about this policy or the handling of a report you submitted, use the form on the <a href=\"dual-subtitles-support.html\">Dual Subtitles support page</a>.",
-      "updated": "Last updated November 18, 2026"
+      "updated": "Last updated December 23, 2026"
    },
    "terms": {
       "title": "Terms of Service",
