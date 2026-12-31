@@ -76,7 +76,7 @@
     if (cards && english) {
       cards.insertBefore(english, cards.firstElementChild);
       document.documentElement.lang = 'en';
-      document.title = 'Thanks for using Dual Subtitles - Studio344';
+      document.title = 'Thanks for using Nijimaku - Studio344';
     }
   }
 })();
